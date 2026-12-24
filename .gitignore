@@ -1,0 +1,9 @@
+@"
+# Sensitive & temporary files
+.env
+__pycache__/
+*.pyc
+reports/
+.venv/
+.github/
+"@ | Set-Content -Path .gitignore -Encoding ascii
